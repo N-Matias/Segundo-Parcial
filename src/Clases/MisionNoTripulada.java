@@ -3,17 +3,22 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package Clases;
+
 import Enums.TipoDispositivo;
+import java.io.Serializable;
+
 /**
- *
  * @author Matias
  */
-public class MisionNoTripulada extends MisionEspacial{
-    private TipoDispositivo tipoDispositivo;
-    
-    public MisionNoTripulada(){};
+public class MisionNoTripulada extends MisionEspacial implements Serializable {
 
-    public MisionNoTripulada(int idMision, String nombre, String destino, double presupuesto, int duracionEstimadaDias, AgenciaEspacial agencia) {
+    private TipoDispositivo tipoDispositivo;
+
+    public MisionNoTripulada() {
+    }
+
+    public MisionNoTripulada(int idMision, String nombre, String destino, double presupuesto,
+                             int duracionEstimadaDias, AgenciaEspacial agencia, TipoDispositivo tipoDispositivo) {
         super(idMision, nombre, destino, presupuesto, duracionEstimadaDias, agencia);
         this.tipoDispositivo = tipoDispositivo;
     }
@@ -26,14 +31,18 @@ public class MisionNoTripulada extends MisionEspacial{
         this.tipoDispositivo = tipoDispositivo;
     }
 
-    
     @Override
-    public String getTipoMision(){
+    public String getTipoMision() {
         return "No Tripulada";
     }
-    
+
     @Override
-    public String getDetalleMision(){
-        return tipoDispositivo.toString();
+    public String getDetalleMision() {
+        String retorno = "" ;
+        if(tipoDispositivo != null){
+        retorno = tipoDispositivo.toString();
+        }
+        
+        return retorno;
     }
 }

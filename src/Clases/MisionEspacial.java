@@ -4,11 +4,13 @@
  */
 package Clases;
 import java.util.*;
+import java.io.Serializable;
+
 /**
  *
  * @author Matias
  */
-public abstract class MisionEspacial {
+public abstract class MisionEspacial implements Serializable{
     private int idMision;
     private String nombre;
     private String destino;

@@ -4,16 +4,18 @@
  */
 package Clases;
 
+import java.io.Serializable;
+
 /**
  *
  * @author Matias
  */
-public class MisionTripulada extends MisionEspacial{
+public class MisionTripulada extends MisionEspacial implements Serializable{
     private int cantidadAstronautas;
     
     public MisionTripulada(){};
 
-    public MisionTripulada(int idMision, String nombre, String destino, double presupuesto, int duracionEstimadaDias, AgenciaEspacial agencia) {
+    public MisionTripulada(int idMision, String nombre, String destino, double presupuesto, int duracionEstimadaDias, AgenciaEspacial agencia, int cantidadAstronautas) {
         super(idMision, nombre, destino, presupuesto, duracionEstimadaDias, agencia);
         this.cantidadAstronautas = cantidadAstronautas;
     }

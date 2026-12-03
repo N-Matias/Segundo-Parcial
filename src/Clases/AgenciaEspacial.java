@@ -3,12 +3,12 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package Clases;
-
+import java.io.Serializable;
 /**
  *
  * @author Matias
  */
-public class AgenciaEspacial {
+public class AgenciaEspacial implements Serializable{
     int id;
     String nombre;
     String pais;
