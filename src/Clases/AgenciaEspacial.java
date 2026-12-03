@@ -9,11 +9,11 @@ import java.io.Serializable;
  * @author Matias
  */
 public class AgenciaEspacial implements Serializable{
-    int id;
-    String nombre;
-    String pais;
-    int anioFundacion;
-    String email;
+    private int id;
+    private String nombre;
+    private String pais;
+    private int anioFundacion;
+    private String email;
     
     public AgenciaEspacial(){}
 

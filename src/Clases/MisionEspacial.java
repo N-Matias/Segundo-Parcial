@@ -83,7 +83,10 @@ public abstract class MisionEspacial implements Serializable{
     
     @Override
     public String toString() {
-        return "ID de la mision: " + idMision + ". Nombre: "+ nombre + ". Destino: " + destino + ". Agencia: " + agencia.getNombre();
+        String nombreAgencia = "Sin Agencia";
+        if(agencia.getNombre()!=null){
+            nombreAgencia = agencia.getNombre();}
+        return "ID de la mision: " + idMision + ". Nombre: "+ nombre + ". Destino: " + destino + ". Agencia: " + nombreAgencia;
     }
 
     @Override

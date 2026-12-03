@@ -54,6 +54,8 @@
                         <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#agregar" prefHeight="34.0" style="-fx-background-color: #2563eb; -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Agregar" />
                         <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#modificar" prefHeight="34.0" style="-fx-background-color: #e2e8f0; -fx-text-fill: #1e293b; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Modificar" />
                         <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#eliminar" prefHeight="34.0" style="-fx-background-color: #fee2e2; -fx-text-fill: #b91c1c; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Eliminar" />
+                        <Button layoutX="25.0" layoutY="98.0" maxWidth="Infinity" mnemonicParsing="false" onAction="#leerTxt" prefHeight="34.0" style="-fx-background-color: #e2e8f0; -fx-text-fill: #1e293b; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Imprimir presupuesto" />
+                        <Button layoutX="25.0" layoutY="186.0" maxWidth="Infinity" mnemonicParsing="false" onAction="#exportarTxtAltoPresupuesto" prefHeight="34.0" prefWidth="137.0" style="-fx-background-color: #e2e8f0; -fx-text-fill: #1e293b; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand;" text="Exportar presupuesto mas alto" />
                      </children>
                   </VBox>
                </children>

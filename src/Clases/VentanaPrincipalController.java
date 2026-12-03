@@ -90,9 +90,26 @@ public class VentanaPrincipalController implements Initializable {
         }
         
     }
+    @FXML
+    private void leerTxt(ActionEvent event) {
+         try {
+             String contenido = gestor.leerTxt();
+             mostrarAviso(contenido);
+         } catch (Exception e) {
+             mostrarAviso("No se puede leer: " + e.getMessage());
+         }
+     }
+
+    @FXML
+    private void exportarTxtAltoPresupuesto(ActionEvent event) {
+         try {
+             gestor.exportarTxtAltoPresupuesto();
+             mostrarAviso("Archivo alto_presupuesto.txt exportado correctamente.");
+         } catch (Exception e) {
+             mostrarAviso("No se puede exportar: " + e.getMessage());
+         }
+     }
     
-
-
 
   
 
@@ -111,8 +128,8 @@ public class VentanaPrincipalController implements Initializable {
             Parent root = loader.load();
 
             FormularioController controller = loader.getController();
-            controller.setMision(misionAEditar);
             controller.setAgencia(gestor.getAgencias());
+            controller.setMision(misionAEditar);
 
             Stage stage = new Stage();
             stage.initModality(Modality.APPLICATION_MODAL);
@@ -140,5 +157,5 @@ public class VentanaPrincipalController implements Initializable {
         alert.setHeaderText(null);
         alert.setContentText(mensaje);
         alert.showAndWait();
-    }
-}
+    }}
+
